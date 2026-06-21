@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Bag — VELA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://t.contentsquare.net/uxa/61a205ad5dff6.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <nav class="nav-left">
+      <a href="plp.html">Women</a>
+      <a href="plp.html">Men</a>
+      <a href="plp.html">New Arrivals</a>
+      <a href="plp.html">Sale</a>
+    </nav>
+    <a href="index.html" class="logo">VELA</a>
+    <div class="nav-right">
+      <button class="icon-btn" onclick="showToast('Search coming soon')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <a href="cart.html" class="icon-btn" aria-label="Cart">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-count" id="cartBadge">2</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="cart-layout">
+
+  <!-- ITEMS -->
+  <div>
+    <h1 class="cart-title">Your Bag</h1>
+    <p class="cart-subtitle" id="cartSubtitle">2 items</p>
+
+    <div id="cartItems">
+
+      <div class="cart-item" id="item1">
+        <a href="pdp.html" class="cart-item-image">
+          <img src="https://picsum.photos/seed/vp1a/96/128" alt="Oversized Linen Blazer">
+        </a>
+        <div>
+          <p class="cart-item-name">Oversized Linen Blazer</p>
+          <p class="cart-item-variant">Ivory / Size M</p>
+          <div class="qty-control">
+            <button class="qty-btn" onclick="changeQty('item1', -1)">−</button>
+            <span class="qty-display" id="qty-item1">1</span>
+            <button class="qty-btn" onclick="changeQty('item1', 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-item-right">
+          <p class="cart-item-price" id="price-item1">$189.00</p>
+          <button class="remove-btn" onclick="removeItem('item1', 189)">Remove</button>
+        </div>
+      </div>
+
+      <div class="cart-item" id="item2">
+        <a href="pdp.html" class="cart-item-image">
+          <img src="https://picsum.photos/seed/vp4/96/128" alt="Silk Camisole Top">
+        </a>
+        <div>
+          <p class="cart-item-name">Silk Camisole Top</p>
+          <p class="cart-item-variant">Blush / Size S</p>
+          <div class="qty-control">
+            <button class="qty-btn" onclick="changeQty('item2', -1)">−</button>
+            <span class="qty-display" id="qty-item2">1</span>
+            <button class="qty-btn" onclick="changeQty('item2', 1)">+</button>
+          </div>
+        </div>
+        <div class="cart-item-right">
+          <p class="cart-item-price" id="price-item2">$67.00</p>
+          <button class="remove-btn" onclick="removeItem('item2', 67)">Remove</button>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="margin-top:32px;">
+      <a href="plp.html" style="font-size:12px;letter-spacing:0.07em;text-transform:uppercase;color:var(--gray-600);border-bottom:1px solid var(--gray-400);padding-bottom:2px;">← Continue Shopping</a>
+    </div>
+  </div>
+
+  <!-- ORDER SUMMARY -->
+  <div>
+    <div class="order-summary">
+      <h2 class="summary-title">Order Summary</h2>
+
+      <div class="summary-row">
+        <span>Subtotal</span>
+        <span id="subtotal">$256.00</span>
+      </div>
+      <div class="summary-row">
+        <span>Shipping</span>
+        <span id="shipping">Free</span>
+      </div>
+      <div class="summary-row">
+        <span>Estimated Tax</span>
+        <span id="tax">$20.48</span>
+      </div>
+
+      <hr class="summary-divider">
+
+      <div class="summary-total">
+        <span>Total</span>
+        <span id="total">$276.48</span>
+      </div>
+
+      <form class="promo-form" onsubmit="applyPromo(event)">
+        <input type="text" placeholder="Promo code" id="promoInput">
+        <button type="submit">Apply</button>
+      </form>
+
+      <button class="btn btn-dark checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+
+      <div style="margin-top:16px;text-align:center;font-size:11px;color:var(--gray-400);">
+        🔒 &nbsp; Secure checkout · SSL encrypted
+      </div>
+    </div>
+
+    <div style="margin-top:20px;padding:20px;border:1px solid var(--gray-200);font-size:12px;color:var(--gray-600);line-height:1.7;">
+      <strong style="font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--black);">Free Returns</strong><br>
+      Changed your mind? Return any item within 30 days, no questions asked.
+    </div>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">VELA</a>
+      <p>Contemporary essentials designed for a considered life.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <ul><li><a href="plp.html">Women</a></li><li><a href="plp.html">Men</a></li><li><a href="plp.html">New Arrivals</a></li><li><a href="plp.html">Sale</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4>Help</h4>
+      <ul><li><a href="#">Sizing</a></li><li><a href="#">Returns</a></li><li><a href="#">Contact</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul><li><a href="#">About</a></li><li><a href="#">Sustainability</a></li><li><a href="#">Careers</a></li></ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 VELA. All rights reserved.</span>
+    <span>Privacy · Terms</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const basePrices = { item1: 189, item2: 67 };
+const qtys = { item1: 1, item2: 1 };
+let activeItems = new Set(['item1', 'item2']);
+let promoApplied = false;
+
+function changeQty(id, delta) {
+  const newQty = Math.max(1, qtys[id] + delta);
+  qtys[id] = newQty;
+  document.getElementById('qty-' + id).textContent = newQty;
+  document.getElementById('price-' + id).textContent = '$' + (basePrices[id] * newQty).toFixed(2);
+  recalc();
+}
+
+function removeItem(id, price) {
+  document.getElementById(id).style.display = 'none';
+  activeItems.delete(id);
+  recalc();
+  showToast('Item removed');
+}
+
+function recalc() {
+  let sub = 0;
+  activeItems.forEach(id => { sub += basePrices[id] * qtys[id]; });
+  const tax = sub * 0.08;
+  const shipping = sub >= 150 ? 0 : 8;
+  const total = sub + tax + shipping;
+  document.getElementById('subtotal').textContent = '$' + sub.toFixed(2);
+  document.getElementById('shipping').textContent = shipping === 0 ? 'Free' : '$' + shipping.toFixed(2);
+  document.getElementById('tax').textContent = '$' + tax.toFixed(2);
+  document.getElementById('total').textContent = '$' + (promoApplied ? total * 0.9 : total).toFixed(2);
+  const count = activeItems.size;
+  document.getElementById('cartSubtitle').textContent = count + (count === 1 ? ' item' : ' items');
+  document.getElementById('cartBadge').textContent = count;
+}
+
+function applyPromo(e) {
+  e.preventDefault();
+  const code = document.getElementById('promoInput').value.trim().toUpperCase();
+  if (!code) return;
+  if (code === 'VELA10' && !promoApplied) {
+    promoApplied = true;
+    recalc();
+    showToast('VELA10 applied — 10% off!');
+  } else if (promoApplied) {
+    showToast('Promo already applied');
+  } else {
+    showToast('Invalid promo code');
+  }
+}
+
+function checkout() {
+  showToast('Redirecting to secure checkout…');
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2500);
+}
+</script>
+</body>
+</html>

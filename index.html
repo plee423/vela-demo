@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VELA — Modern Essentials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://t.contentsquare.net/uxa/61a205ad5dff6.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <nav class="nav-left">
+      <a href="plp.html">Women</a>
+      <a href="plp.html">Men</a>
+      <a href="plp.html">New Arrivals</a>
+      <a href="plp.html">Sale</a>
+    </nav>
+    <a href="index.html" class="logo">VELA</a>
+    <div class="nav-right">
+      <button class="icon-btn" onclick="showToast('Search coming soon')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <a href="cart.html" class="icon-btn" aria-label="Cart">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-count">2</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-image">
+    <img src="https://picsum.photos/seed/velahero/1440/800" alt="Summer 2025 Collection">
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-label">New Arrivals — Summer 2025</p>
+    <h1>Effortless Linen &amp; Natural Textures</h1>
+    <a href="plp.html" class="btn btn-light">Shop the Collection</a>
+  </div>
+</section>
+
+<section class="categories">
+  <div class="section-header">
+    <h2 class="section-title">Shop by Category</h2>
+  </div>
+  <div class="category-grid">
+    <a href="plp.html" class="category-card">
+      <img src="https://picsum.photos/seed/velacat1/600/800" alt="Women">
+      <div class="category-label">Women</div>
+    </a>
+    <a href="plp.html" class="category-card">
+      <img src="https://picsum.photos/seed/velacat2/600/800" alt="Men">
+      <div class="category-label">Men</div>
+    </a>
+    <a href="plp.html" class="category-card">
+      <img src="https://picsum.photos/seed/velacat3/600/800" alt="New Arrivals">
+      <div class="category-label">New Arrivals</div>
+    </a>
+  </div>
+</section>
+
+<section class="products-section">
+  <div class="section-header">
+    <h2 class="section-title">Trending Now</h2>
+    <a href="plp.html" class="section-link">View All</a>
+  </div>
+  <div class="product-grid">
+    <a href="pdp.html" class="product-card">
+      <div class="product-image">
+        <img src="https://picsum.photos/seed/vp1/400/533" alt="Oversized Linen Blazer">
+        <span class="product-badge">New</span>
+        <button class="product-wishlist" onclick="event.preventDefault(); toggleWishlist(this)">♡</button>
+      </div>
+      <p class="product-name">Oversized Linen Blazer</p>
+      <p class="product-color">Ivory</p>
+      <p class="product-price">$189</p>
+    </a>
+    <a href="pdp.html" class="product-card">
+      <div class="product-image">
+        <img src="https://picsum.photos/seed/vp2/400/533" alt="Ribbed Knit Midi Dress">
+        <button class="product-wishlist" onclick="event.preventDefault(); toggleWishlist(this)">♡</button>
+      </div>
+      <p class="product-name">Ribbed Knit Midi Dress</p>
+      <p class="product-color">Camel</p>
+      <p class="product-price">$145</p>
+    </a>
+    <a href="pdp.html" class="product-card">
+      <div class="product-image">
+        <img src="https://picsum.photos/seed/vp3/400/533" alt="Wide-Leg Trousers">
+        <button class="product-wishlist" onclick="event.preventDefault(); toggleWishlist(this)">♡</button>
+      </div>
+      <p class="product-name">Wide-Leg Trousers</p>
+      <p class="product-color">Black</p>
+      <p class="product-price">$165</p>
+    </a>
+    <a href="pdp.html" class="product-card">
+      <div class="product-image">
+        <img src="https://picsum.photos/seed/vp4/400/533" alt="Silk Camisole">
+        <span class="product-badge sale">Sale</span>
+        <button class="product-wishlist" onclick="event.preventDefault(); toggleWishlist(this)">♡</button>
+      </div>
+      <p class="product-name">Silk Camisole Top</p>
+      <p class="product-color">Blush</p>
+      <p class="product-price">
+        <span class="price-original">$95</span>
+        <span class="price-sale">$67</span>
+      </p>
+    </a>
+  </div>
+</section>
+
+<section class="newsletter">
+  <h2>Join the VELA Circle</h2>
+  <p>Early access to new collections, exclusive offers, and styling notes.</p>
+  <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+    <input type="email" placeholder="your@email.com" required>
+    <button type="submit">Subscribe</button>
+  </form>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo">VELA</span>
+      <p>Contemporary essentials designed for a considered life. Sustainably made, endlessly worn.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="plp.html">Women</a></li>
+        <li><a href="plp.html">Men</a></li>
+        <li><a href="plp.html">New Arrivals</a></li>
+        <li><a href="plp.html">Sale</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Help</h4>
+      <ul>
+        <li><a href="#">Sizing Guide</a></li>
+        <li><a href="#">Shipping &amp; Returns</a></li>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">FAQ</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About VELA</a></li>
+        <li><a href="#">Sustainability</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Press</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 VELA. All rights reserved.</span>
+    <span>Privacy Policy · Cookie Settings · Terms</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2500);
+}
+function toggleWishlist(btn) {
+  btn.textContent = btn.textContent === '♡' ? '♥' : '♡';
+  showToast(btn.textContent === '♥' ? 'Added to wishlist' : 'Removed from wishlist');
+}
+function handleNewsletter(e) {
+  e.preventDefault();
+  showToast('Thank you for subscribing!');
+  e.target.reset();
+}
+</script>
+</body>
+</html>

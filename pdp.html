@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oversized Linen Blazer — VELA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://t.contentsquare.net/uxa/61a205ad5dff6.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <nav class="nav-left">
+      <a href="plp.html">Women</a>
+      <a href="plp.html">Men</a>
+      <a href="plp.html">New Arrivals</a>
+      <a href="plp.html">Sale</a>
+    </nav>
+    <a href="index.html" class="logo">VELA</a>
+    <div class="nav-right">
+      <button class="icon-btn" onclick="showToast('Search coming soon')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <a href="cart.html" class="icon-btn" aria-label="Cart">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-count" id="cartCount">2</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="breadcrumb">
+  <a href="index.html">Home</a> / <a href="plp.html">Women</a> / Oversized Linen Blazer
+</div>
+
+<div class="pdp-layout">
+
+  <!-- IMAGES -->
+  <div class="pdp-images">
+    <div class="image-thumbnails">
+      <div class="thumb active" onclick="switchImage(0)">
+        <img src="https://picsum.photos/seed/vp1a/80/107" alt="View 1">
+      </div>
+      <div class="thumb" onclick="switchImage(1)">
+        <img src="https://picsum.photos/seed/vp1b/80/107" alt="View 2">
+      </div>
+      <div class="thumb" onclick="switchImage(2)">
+        <img src="https://picsum.photos/seed/vp1c/80/107" alt="View 3">
+      </div>
+      <div class="thumb" onclick="switchImage(3)">
+        <img src="https://picsum.photos/seed/vp1d/80/107" alt="View 4">
+      </div>
+    </div>
+    <div class="main-image" id="mainImage">
+      <img id="mainImg" src="https://picsum.photos/seed/vp1a/600/800" alt="Oversized Linen Blazer">
+    </div>
+  </div>
+
+  <!-- INFO -->
+  <div class="pdp-info">
+    <p class="pdp-breadcrumb"><a href="plp.html">Women</a> / Outerwear</p>
+    <h1 class="pdp-name">Oversized Linen Blazer</h1>
+    <p class="pdp-price">$189.00</p>
+
+    <!-- COLOUR -->
+    <p class="option-label">Colour: <span id="selectedColour">Ivory</span></p>
+    <div class="color-options">
+      <div class="color-swatch active" style="background:#f5f0e8" title="Ivory" onclick="selectColour(this, 'Ivory')"></div>
+      <div class="color-swatch" style="background:#111111" title="Black" onclick="selectColour(this, 'Black')"></div>
+      <div class="color-swatch" style="background:#c8b89a" title="Sand" onclick="selectColour(this, 'Sand')"></div>
+      <div class="color-swatch" style="background:#7a8c6e" title="Sage" onclick="selectColour(this, 'Sage')"></div>
+    </div>
+
+    <!-- SIZE -->
+    <p class="option-label">Size: <span id="selectedSize">—</span></p>
+    <div class="size-options">
+      <button class="size-btn unavailable" disabled>XS</button>
+      <button class="size-btn" onclick="selectSize(this)">S</button>
+      <button class="size-btn" onclick="selectSize(this)">M</button>
+      <button class="size-btn" onclick="selectSize(this)">L</button>
+      <button class="size-btn" onclick="selectSize(this)">XL</button>
+    </div>
+    <p style="font-size:12px;color:var(--gray-400);margin-bottom:24px;"><a href="#" style="color:var(--gray-600);text-decoration:underline">Size guide</a> — XS is currently sold out</p>
+
+    <!-- ACTIONS -->
+    <button class="btn btn-dark add-to-cart" onclick="addToCart()">Add to Bag</button>
+    <button class="btn btn-outline add-to-wishlist" onclick="addToWishlist()">Save to Wishlist</button>
+
+    <!-- PERKS -->
+    <div style="margin-top:28px;display:flex;flex-direction:column;gap:10px;font-size:12px;color:var(--gray-600);">
+      <div>✓ &nbsp; Free shipping on orders over $150</div>
+      <div>✓ &nbsp; Free returns within 30 days</div>
+      <div>✓ &nbsp; Carbon-neutral delivery</div>
+    </div>
+
+    <!-- TABS -->
+    <div class="product-tabs">
+      <div class="tab-headers">
+        <div class="tab-header active" onclick="switchTab(this, 'details')">Details</div>
+        <div class="tab-header" onclick="switchTab(this, 'materials')">Materials &amp; Care</div>
+        <div class="tab-header" onclick="switchTab(this, 'shipping')">Shipping</div>
+      </div>
+      <div class="tab-content active" id="tab-details">
+        <p style="margin-bottom:12px">A relaxed, oversized silhouette in breathable European linen. Notch lapels, a single-button closure, and two patch pockets. Fully lined in TENCEL™ for a smooth, comfortable feel.</p>
+        <ul>
+          <li>Relaxed, oversized fit — size down if preferred</li>
+          <li>Notch lapels, single-button closure</li>
+          <li>Two patch pockets, one chest pocket</li>
+          <li>100% European Linen outer, TENCEL™ lining</li>
+          <li>Model is 5'9" and wears a size S</li>
+        </ul>
+      </div>
+      <div class="tab-content" id="tab-materials">
+        <p style="margin-bottom:12px"><strong>Outer:</strong> 100% European Linen (OEKO-TEX® certified)<br>
+        <strong>Lining:</strong> 100% TENCEL™ Lyocell</p>
+        <ul>
+          <li>Dry clean recommended</li>
+          <li>Can be hand-washed in cold water</li>
+          <li>Lay flat to dry — do not tumble dry</li>
+          <li>Iron on low heat if needed</li>
+          <li>Linen softens naturally with wear and washing</li>
+        </ul>
+      </div>
+      <div class="tab-content" id="tab-shipping">
+        <ul>
+          <li>Standard delivery (3–5 days): Free over $150, otherwise $8</li>
+          <li>Express delivery (1–2 days): $18</li>
+          <li>Free returns within 30 days of receipt</li>
+          <li>International shipping available to 40+ countries</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- RELATED PRODUCTS -->
+<section class="related-section">
+  <div class="section-header">
+    <h2 class="section-title">You May Also Like</h2>
+    <a href="plp.html" class="section-link">View All</a>
+  </div>
+  <div class="related-grid">
+    <a href="pdp.html" class="product-card">
+      <div class="product-image">
+        <img src="https://picsum.photos/seed/vp5/400/533" alt="Relaxed Linen Shirt">
+        <button class="product-wishlist" onclick="event.preventDefault(); toggleWishlist(this)">♡</button>
+      </div>
+      <p class="product-name">Relaxed Linen Shirt</p>
+      <p class="product-color">Sage / White</p>
+      <p class="product-price">$125</p>
+    </a>
+    <a href="pdp.html" class="product-card">
+      <div class="product-image">
+        <img src="https://picsum.photos/seed/vp3/400/533" alt="Wide-Leg Linen Trousers">
+        <button class="product-wishlist" onclick="event.preventDefault(); toggleWishlist(this)">♡</button>
+      </div>
+      <p class="product-name">Wide-Leg Linen Trousers</p>
+      <p class="product-color">Sand / Black</p>
+      <p class="product-price">$165</p>
+    </a>
+    <a href="pdp.html" class="product-card">
+      <div class="product-image">
+        <img src="https://picsum.photos/seed/vp6/400/533" alt="Pleated Midi Skirt">
+        <button class="product-wishlist" onclick="event.preventDefault(); toggleWishlist(this)">♡</button>
+      </div>
+      <p class="product-name">Pleated Midi Skirt</p>
+      <p class="product-color">Navy / Camel</p>
+      <p class="product-price">$110</p>
+    </a>
+    <a href="pdp.html" class="product-card">
+      <div class="product-image">
+        <img src="https://picsum.photos/seed/vp2/400/533" alt="Ribbed Knit Midi Dress">
+        <button class="product-wishlist" onclick="event.preventDefault(); toggleWishlist(this)">♡</button>
+      </div>
+      <p class="product-name">Ribbed Knit Midi Dress</p>
+      <p class="product-color">Camel</p>
+      <p class="product-price">$145</p>
+    </a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">VELA</a>
+      <p>Contemporary essentials designed for a considered life.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <ul><li><a href="plp.html">Women</a></li><li><a href="plp.html">Men</a></li><li><a href="plp.html">New Arrivals</a></li><li><a href="plp.html">Sale</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4>Help</h4>
+      <ul><li><a href="#">Sizing</a></li><li><a href="#">Returns</a></li><li><a href="#">Contact</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul><li><a href="#">About</a></li><li><a href="#">Sustainability</a></li><li><a href="#">Careers</a></li></ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 VELA. All rights reserved.</span>
+    <span>Privacy · Terms</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const thumbSeeds = ['vp1a','vp1b','vp1c','vp1d'];
+
+function switchImage(idx) {
+  document.getElementById('mainImg').src = `https://picsum.photos/seed/${thumbSeeds[idx]}/600/800`;
+  document.querySelectorAll('.thumb').forEach((t, i) => t.classList.toggle('active', i === idx));
+}
+
+function selectColour(el, name) {
+  document.querySelectorAll('.color-swatch').forEach(s => s.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('selectedColour').textContent = name;
+}
+
+function selectSize(btn) {
+  document.querySelectorAll('.size-btn:not(.unavailable)').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('selectedSize').textContent = btn.textContent;
+}
+
+function addToCart() {
+  const size = document.getElementById('selectedSize').textContent;
+  if (size === '—') { showToast('Please select a size'); return; }
+  const count = document.getElementById('cartCount');
+  count.textContent = parseInt(count.textContent) + 1;
+  showToast('Added to bag — ' + size);
+}
+
+function addToWishlist() {
+  showToast('Saved to wishlist ♥');
+}
+
+function switchTab(el, tabId) {
+  document.querySelectorAll('.tab-header').forEach(h => h.classList.remove('active'));
+  document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+  el.classList.add('active');
+  document.getElementById('tab-' + tabId).classList.add('active');
+}
+
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2500);
+}
+
+function toggleWishlist(btn) {
+  btn.textContent = btn.textContent === '♡' ? '♥' : '♡';
+  showToast(btn.textContent === '♥' ? 'Added to wishlist' : 'Removed from wishlist');
+}
+</script>
+</body>
+</html>

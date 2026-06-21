@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Women — VELA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://t.contentsquare.net/uxa/61a205ad5dff6.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <nav class="nav-left">
+      <a href="plp.html" style="color:var(--black)">Women</a>
+      <a href="plp.html">Men</a>
+      <a href="plp.html">New Arrivals</a>
+      <a href="plp.html">Sale</a>
+    </nav>
+    <a href="index.html" class="logo">VELA</a>
+    <div class="nav-right">
+      <button class="icon-btn" onclick="showToast('Search coming soon')">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      </button>
+      <a href="cart.html" class="icon-btn" aria-label="Cart">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-count">2</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<div class="page-hero">
+  <h1>Women</h1>
+  <p>Considered pieces for every occasion — 48 styles</p>
+</div>
+
+<div class="breadcrumb">
+  <a href="index.html">Home</a> / Women
+</div>
+
+<div class="plp-layout">
+
+  <!-- FILTERS -->
+  <aside class="filters-sidebar">
+    <h3>Filter &amp; Sort</h3>
+
+    <div class="filter-group">
+      <div class="filter-group-title">Category <span>+</span></div>
+      <div class="filter-option"><input type="checkbox" id="f-tops"><label for="f-tops">Tops &amp; Blouses</label></div>
+      <div class="filter-option"><input type="checkbox" id="f-dresses" checked><label for="f-dresses">Dresses</label></div>
+      <div class="filter-option"><input type="checkbox" id="f-trousers"><label for="f-trousers">Trousers &amp; Skirts</label></div>
+      <div class="filter-option"><input type="checkbox" id="f-outerwear"><label for="f-outerwear">Outerwear</label></div>
+      <div class="filter-option"><input type="checkbox" id="f-knitwear"><label for="f-knitwear">Knitwear</label></div>
+    </div>
+
+    <div class="filter-group">
+      <div class="filter-group-title">Size <span>+</span></div>
+      <div class="filter-option"><input type="checkbox" id="s-xs"><label for="s-xs">XS</label></div>
+      <div class="filter-option"><input type="checkbox" id="s-s" checked><label for="s-s">S</label></div>
+      <div class="filter-option"><input type="checkbox" id="s-m" checked><label for="s-m">M</label></div>
+      <div class="filter-option"><input type="checkbox" id="s-l"><label for="s-l">L</label></div>
+      <div class="filter-option"><input type="checkbox" id="s-xl"><label for="s-xl">XL</label></div>
+    </div>
+
+    <div class="filter-group">
+      <div class="filter-group-title">Colour <span>+</span></div>
+      <div class="filter-option"><input type="checkbox" id="c-black" checked><label for="c-black">Black</label></div>
+      <div class="filter-option"><input type="checkbox" id="c-white"><label for="c-white">White / Ivory</label></div>
+      <div class="filter-option"><input type="checkbox" id="c-neutral"><label for="c-neutral">Neutrals</label></div>
+      <div class="filter-option"><input type="checkbox" id="c-colour"><label for="c-colour">Colour</label></div>
+    </div>
+
+    <div class="filter-group">
+      <div class="filter-group-title">Price <span>+</span></div>
+      <div class="filter-option"><input type="checkbox" id="p-under100"><label for="p-under100">Under $100</label></div>
+      <div class="filter-option"><input type="checkbox" id="p-100-200" checked><label for="p-100-200">$100 – $200</label></div>
+      <div class="filter-option"><input type="checkbox" id="p-over200"><label for="p-over200">Over $200</label></div>
+    </div>
+
+    <div class="filter-group">
+      <div class="filter-group-title">Material <span>+</span></div>
+      <div class="filter-option"><input type="checkbox" id="m-linen" checked><label for="m-linen">Linen</label></div>
+      <div class="filter-option"><input type="checkbox" id="m-silk"><label for="m-silk">Silk</label></div>
+      <div class="filter-option"><input type="checkbox" id="m-cotton"><label for="m-cotton">Cotton</label></div>
+      <div class="filter-option"><input type="checkbox" id="m-knitwear"><label for="m-knitwear">Knitwear</label></div>
+    </div>
+  </aside>
+
+  <!-- PRODUCTS -->
+  <div>
+    <div class="plp-header">
+      <div>
+        <h2 class="plp-title">All Women</h2>
+        <p class="plp-meta">48 products</p>
+      </div>
+      <select class="sort-select" onchange="showToast('Sorting by: ' + this.options[this.selectedIndex].text)">
+        <option>Sort: Featured</option>
+        <option>Price: Low to High</option>
+        <option>Price: High to Low</option>
+        <option>Newest</option>
+        <option>Best Selling</option>
+      </select>
+    </div>
+
+    <div class="plp-grid">
+
+      <a href="pdp.html" class="product-card">
+        <div class="product-image">
+          <img src="https://picsum.photos/seed/vp1/400/533" alt="Oversized Linen Blazer">
+          <span class="product-badge">New</span>
+          <button class="product-wishlist" onclick="event.preventDefault(); toggleWishlist(this)">♡</button>
+        </div>
+        <p class="product-name">Oversized Linen Blazer</p>
+        <p class="product-color">Ivory / Black</p>
+        <p class="product-price">$189</p>
+      </a>
+
+      <a href="pdp.html" class="product-card">
+        <div class="product-image">
+          <img src="https://picsum.photos/seed/vp2/400/533" alt="Ribbed Knit Midi Dress">
+          <button class="product-wishlist" onclick="event.preventDefault(); toggleWishlist(this)">♡</button>
+        </div>
+        <p class="product-name">Ribbed Knit Midi Dress</p>
+        <p class="product-color">Camel / Oatmeal</p>
+        <p class="product-price">$145</p>
+      </a>
+
+      <a href="pdp.html" class="product-card">
+        <div class="product-image">
+          <img src="https://picsum.photos/seed/vp3/400/533" alt="Wide-Leg Linen Trousers">
+          <button class="product-wishlist" onclick="event.preventDefault(); toggleWishlist(this)">♡</button>
+        </div>
+        <p class="product-name">Wide-Leg Linen Trousers</p>
+        <p class="product-color">Black / Sand</p>
+        <p class="product-price">$165</p>
+      </a>
+
+      <a href="pdp.html" class="product-card">
+        <div class="product-image">
+          <img src="https://picsum.photos/seed/vp4/400/533" alt="Silk Camisole Top">
+          <span class="product-badge sale">Sale</span>
+          <button class="product-wishlist" onclick="event.preventDefault(); toggleWishlist(this)">♡</button>
+        </div>
+        <p class="product-name">Silk Camisole Top</p>
+        <p class="product-color">Blush / Ivory</p>
+        <p class="product-price">
+          <span class="price-original">$95</span>
+          <span class="price-sale">$67</span>
+        </p>
+      </a>
+
+      <a href="pdp.html" class="product-card">
+        <div class="product-image">
+          <img src="https://picsum.photos/seed/vp5/400/533" alt="Relaxed Linen Shirt">
+          <span class="product-badge">New</span>
+          <button class="product-wishlist" onclick="event.preventDefault(); toggleWishlist(this)">♡</button>
+        </div>
+        <p class="product-name">Relaxed Linen Shirt</p>
+        <p class="product-color">Sage / White</p>
+        <p class="product-price">$125</p>
+      </a>
+
+      <a href="pdp.html" class="product-card">
+        <div class="product-image">
+          <img src="https://picsum.photos/seed/vp6/400/533" alt="Pleated Midi Skirt">
+          <button class="product-wishlist" onclick="event.preventDefault(); toggleWishlist(this)">♡</button>
+        </div>
+        <p class="product-name">Pleated Midi Skirt</p>
+        <p class="product-color">Navy / Camel</p>
+        <p class="product-price">$110</p>
+      </a>
+
+      <a href="pdp.html" class="product-card">
+        <div class="product-image">
+          <img src="https://picsum.photos/seed/vp7/400/533" alt="Structured Wool Coat">
+          <button class="product-wishlist" onclick="event.preventDefault(); toggleWishlist(this)">♡</button>
+        </div>
+        <p class="product-name">Structured Wool Coat</p>
+        <p class="product-color">Camel / Charcoal</p>
+        <p class="product-price">$395</p>
+      </a>
+
+      <a href="pdp.html" class="product-card">
+        <div class="product-image">
+          <img src="https://picsum.photos/seed/vp8/400/533" alt="Wrap Midi Dress">
+          <span class="product-badge sale">Sale</span>
+          <button class="product-wishlist" onclick="event.preventDefault(); toggleWishlist(this)">♡</button>
+        </div>
+        <p class="product-name">Wrap Midi Dress</p>
+        <p class="product-color">Terracotta</p>
+        <p class="product-price">
+          <span class="price-original">$135</span>
+          <span class="price-sale">$94</span>
+        </p>
+      </a>
+
+      <a href="pdp.html" class="product-card">
+        <div class="product-image">
+          <img src="https://picsum.photos/seed/vp9/400/533" alt="Crewneck Merino Sweater">
+          <button class="product-wishlist" onclick="event.preventDefault(); toggleWishlist(this)">♡</button>
+        </div>
+        <p class="product-name">Crewneck Merino Sweater</p>
+        <p class="product-color">Oatmeal / Navy</p>
+        <p class="product-price">$135</p>
+      </a>
+
+    </div>
+
+    <div class="pagination">
+      <button class="page-btn active">1</button>
+      <button class="page-btn" onclick="showToast('Page 2')">2</button>
+      <button class="page-btn" onclick="showToast('Page 3')">3</button>
+      <button class="page-btn" onclick="showToast('Page 4')">4</button>
+      <button class="page-btn" onclick="showToast('Next →')">›</button>
+    </div>
+  </div>
+
+</div>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">VELA</a>
+      <p>Contemporary essentials designed for a considered life.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <ul><li><a href="plp.html">Women</a></li><li><a href="plp.html">Men</a></li><li><a href="plp.html">New Arrivals</a></li><li><a href="plp.html">Sale</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4>Help</h4>
+      <ul><li><a href="#">Sizing</a></li><li><a href="#">Returns</a></li><li><a href="#">Contact</a></li></ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul><li><a href="#">About</a></li><li><a href="#">Sustainability</a></li><li><a href="#">Careers</a></li></ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 VELA. All rights reserved.</span>
+    <span>Privacy · Terms</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+function showToast(msg) {
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2500);
+}
+function toggleWishlist(btn) {
+  btn.textContent = btn.textContent === '♡' ? '♥' : '♡';
+  showToast(btn.textContent === '♥' ? 'Added to wishlist' : 'Removed from wishlist');
+}
+</script>
+</body>
+</html>
