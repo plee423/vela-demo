@@ -43,11 +43,11 @@
 
       <div class="cart-item" id="item1">
         <a href="pdp.html" class="cart-item-image">
-          <img src="https://picsum.photos/seed/vp1a/96/128" alt="Oversized Linen Blazer">
+          <img src="https://images.unsplash.com/photo-1608234808654-2a8875faa7fd?w=96&h=128&fit=crop&q=80" alt="Heritage Check Blazer">
         </a>
         <div>
-          <p class="cart-item-name">Oversized Linen Blazer</p>
-          <p class="cart-item-variant">Ivory / Size M</p>
+          <p class="cart-item-name">Heritage Check Blazer</p>
+          <p class="cart-item-variant">Grey Check / Size M</p>
           <div class="qty-control">
             <button class="qty-btn" onclick="changeQty('item1', -1)">−</button>
             <span class="qty-display" id="qty-item1">1</span>
@@ -62,11 +62,11 @@
 
       <div class="cart-item" id="item2">
         <a href="pdp.html" class="cart-item-image">
-          <img src="https://picsum.photos/seed/vp4/96/128" alt="Silk Camisole Top">
+          <img src="https://images.unsplash.com/photo-1762337677659-3dff175b6d6b?w=96&h=128&fit=crop&q=80" alt="Relaxed Tank Top">
         </a>
         <div>
-          <p class="cart-item-name">Silk Camisole Top</p>
-          <p class="cart-item-variant">Blush / Size S</p>
+          <p class="cart-item-name">Relaxed Tank Top</p>
+          <p class="cart-item-variant">White / Size S</p>
           <div class="qty-control">
             <button class="qty-btn" onclick="changeQty('item2', -1)">−</button>
             <span class="qty-display" id="qty-item2">1</span>
@@ -74,8 +74,8 @@
           </div>
         </div>
         <div class="cart-item-right">
-          <p class="cart-item-price" id="price-item2">$67.00</p>
-          <button class="remove-btn" onclick="removeItem('item2', 67)">Remove</button>
+          <p class="cart-item-price" id="price-item2">$45.00</p>
+          <button class="remove-btn" onclick="removeItem('item2', 45)">Remove</button>
         </div>
       </div>
 
@@ -93,7 +93,7 @@
 
       <div class="summary-row">
         <span>Subtotal</span>
-        <span id="subtotal">$256.00</span>
+        <span id="subtotal">$234.00</span>
       </div>
       <div class="summary-row">
         <span>Shipping</span>
@@ -101,14 +101,14 @@
       </div>
       <div class="summary-row">
         <span>Estimated Tax</span>
-        <span id="tax">$20.48</span>
+        <span id="tax">$18.72</span>
       </div>
 
       <hr class="summary-divider">
 
       <div class="summary-total">
         <span>Total</span>
-        <span id="total">$276.48</span>
+        <span id="total">$252.72</span>
       </div>
 
       <form class="promo-form" onsubmit="applyPromo(event)">
@@ -159,7 +159,7 @@
 <div class="toast" id="toast"></div>
 
 <script>
-const basePrices = { item1: 189, item2: 67 };
+const basePrices = { item1: 189, item2: 45 };
 const qtys = { item1: 1, item2: 1 };
 let activeItems = new Set(['item1', 'item2']);
 let promoApplied = false;
